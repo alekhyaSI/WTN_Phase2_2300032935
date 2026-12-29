@@ -1,0 +1,2 @@
+import {Routes} from "@angular/router";import {HomeComponent,StudentComponent,StudentDetailComponent,AddStudentComponent} from "./pages";import {MaterialDashboardComponent} from "./material-dashboard.component";
+export const routes:Routes=[{path:"home",component:HomeComponent},{path:"students",component:StudentComponent},{path:"students/:id",component:StudentDetailComponent},{path:"add-student",component:AddStudentComponent},{path:"material-dashboard",component:MaterialDashboardComponent},{path:"",redirectTo:"home",pathMatch:"full"}];

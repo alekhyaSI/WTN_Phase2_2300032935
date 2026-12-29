@@ -1,0 +1,77 @@
+{
+  "info": {
+    "name": "WTN Student Management",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List students",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/students"
+      }
+    },
+    {
+      "name": "Get student 1",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/students/1"
+      }
+    },
+    {
+      "name": "Create student",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentName\":\"Ananya Rao\",\"department\":\"CSE\",\"email\":\"ananya@example.com\",\"marks\":88,\"address\":{\"city\":\"Vijayawada\",\"state\":\"AP\"}}"
+        },
+        "url": "http://localhost:8080/students"
+      }
+    },
+    {
+      "name": "Update student 1",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentName\":\"Ananya Rao Updated\",\"department\":\"CSE\",\"email\":\"ananya@example.com\",\"marks\":91}"
+        },
+        "url": "http://localhost:8080/students/1"
+      }
+    },
+    {
+      "name": "Search by department",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/students/department/CSE"
+      }
+    },
+    {
+      "name": "Paged and sorted",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/students/page?page=0&size=5&sortBy=studentName&direction=asc"
+      }
+    },
+    {
+      "name": "Delete student 1",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/students/1"
+      }
+    }
+  ]
+}

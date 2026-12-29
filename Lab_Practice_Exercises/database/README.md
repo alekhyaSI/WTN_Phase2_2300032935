@@ -1,0 +1,1 @@
+Create `studentdb`, `student_service_db`, `course_service_db`, and `marks_service_db`. JPA `ddl-auto=update` creates tables. Verify with `SHOW TABLES; SELECT * FROM students;`.

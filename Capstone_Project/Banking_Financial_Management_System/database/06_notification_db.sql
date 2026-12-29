@@ -1,0 +1,10 @@
+USE notification_db;
+CREATE TABLE IF NOT EXISTS notifications (
+ id BIGINT PRIMARY KEY AUTO_INCREMENT,
+ user_id BIGINT NOT NULL,
+ title VARCHAR(150) NOT NULL,
+ message VARCHAR(500) NOT NULL,
+ read_flag BOOLEAN NOT NULL DEFAULT FALSE,
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+ INDEX idx_notification_user(user_id)
+);

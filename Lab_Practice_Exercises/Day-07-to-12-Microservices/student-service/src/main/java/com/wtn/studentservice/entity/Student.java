@@ -1,0 +1,3 @@
+package com.wtn.studentservice.entity;
+import jakarta.persistence.*;
+@Entity public class Student{ @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long studentId; private String studentName; private String department; private String email; private int marks; @Transient private String note; public Student(){} public Long getStudentId(){return studentId;} public void setStudentId(Long v){studentId=v;} public String getStudentName(){return studentName;} public void setStudentName(String v){studentName=v;} public String getDepartment(){return department;} public void setDepartment(String v){department=v;} public String getEmail(){return email;} public void setEmail(String v){email=v;} public int getMarks(){return marks;} public void setMarks(int v){marks=v;} }

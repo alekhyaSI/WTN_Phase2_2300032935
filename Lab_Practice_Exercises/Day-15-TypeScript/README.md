@@ -1,0 +1,1 @@
+Run `npm install`, `npm run build`, `npm start`. Covers variables, types, arrays, functions, loops, conditions, classes, constructors, methods, inheritance, interfaces and Student object arrays.
